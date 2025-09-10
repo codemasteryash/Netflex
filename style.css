@@ -1,0 +1,244 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url(assests/img/rDJegQJaCyGaYysj2g5XWY.jpg);
+    position: relative;
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    padding-bottom: 50px; /* ✅ Ensures enough space below hero */
+}
+
+.main .box {
+    position: absolute;
+    inset: 0;
+    opacity: 0.65;
+    background-color: black;
+    z-index: 1;
+}
+
+nav {
+    max-width: 60vw;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 175px;
+    position: relative;
+    z-index: 2;
+}
+
+nav img {
+    width: 500px;
+    position: relative;
+    z-index: 10;
+}
+
+nav div {
+    position: relative;
+    z-index: 10;
+}
+
+nav div :first-child {
+    padding: 30px 150px;
+    font-size: 50px;
+    background-color: rgba(130, 125, 125, 0.2);
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+nav div :nth-child(2) {
+    padding: 30px 60px;
+    font-size: 50px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    margin-left: 230px;
+}
+
+.hero {
+    height: 70vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    position: relative;
+    z-index: 2;
+    gap: 50px;
+    padding: 0 30px;
+    text-align: center;
+}
+
+.hero > :nth-child(1) {
+    font-size: 200px;
+    font-weight: bolder;
+}
+
+.hero > :nth-child(2) {
+    font-size: 120px;
+    font-weight: 700;
+}
+
+.hero > :nth-child(3) {
+    font-size: 100px;
+    font-weight: 300;
+}
+
+.hero div {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.hero input[type="text"] {
+    padding: 30px;
+    font-size: 50px;
+    color: white;
+    width: 1000px;
+    max-width: 80vw;
+    border: none;
+    border-radius: 10px;
+    background-color: rgba(23, 23, 23, 0.7);
+}
+
+.hero button {
+    padding: 30px 60px;
+    font-size: 50px;
+    background-color: red;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(93, 92, 92);
+    margin: 20px 0;
+}
+
+.first {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    max-width: 80vw;
+    margin: auto;
+    color: white;
+    flex-wrap: wrap;
+    padding: 40px 0;
+}
+
+.first > div:first-child {
+    font-size: 40px;
+    max-width: 40vw;
+    line-height: 1.4;
+    justify-content: center;
+    align-items: center;
+}
+
+.secimg img {
+    width: 30vw;
+    max-width: 100%;
+    height: auto;
+}
+section.first > div{
+    display: flex;
+    flex-direction: column;
+}
+section.first > div :first-child{
+    font-size: 180px;
+    font-weight: bolder;
+    text-align: left;      /*⬅️ Make sure it's left-aligned*/
+    margin: 0;              /*⬅️ Remove any auto margins*/
+    align-self: flex-start; 
+}
+section.first > div :nth-child(2){
+    font-size: 70px;
+}
+/* Targeting second section specifically */
+.first.second {
+    flex-direction: row; /* Force image left, text right */
+}
+
+/* Make text side styled nicely */
+.first.second > div:last-child {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 40vw;
+}
+
+.first.second > div:last-child span:first-child {
+    font-size: 180px;
+    font-weight: bolder;
+    text-align: left;
+    margin-bottom: 20px;
+    align-self: flex-start;
+}
+
+.first.second > div:last-child span:nth-child(2) {
+    font-size: 70px;
+}
+.faq h2{
+    text-align: center;
+    font-size: 150px;
+}
+.faq{
+    background-color: black;
+    color: white;
+    padding: 34px;
+    gap: 50px;
+}
+.faqbox{
+    transition: all 1s ease-out;
+    display: flex;
+    background-color: rgb(59, 55, 55);
+    justify-content: space-between;
+    padding: 24px;
+    font-size: 100px;
+    max-width: 60vw;
+    margin:30px auto;
+    cursor: pointer;
+}
+.faqbox:hover{
+    background-color: darkgrey;
+}
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;
+}
+footer .question{
+    padding: 34px;
+    font-size: 130px;
+}
+.footer a{
+    font-size: 74px;
+    color: white;
+}
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
